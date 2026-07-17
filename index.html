@@ -24,6 +24,13 @@
   <meta name="keywords" content="mobilier teck, mobilier extérieur teck, mobilier teck intérieur, salon de jardin teck, table teck, aménagement terrasse, teck Indonésie, Balinaisa, simulateur aménagement">
   <meta name="theme-color" content="#B87D4B">
   <link rel="canonical" href="https://balinaisa.ai/">
+  <!-- hreflang : retire le 16/07 parce que ?lang=en n'etait pas une vraie page (son canonical
+       pointait sur /, donc Google ignorait le couple). Remis parce que /en/ EST une page, avec
+       son propre canonical auto-referent : c'est la condition pour que Google honore
+       l'alternance. tools/build-en.js reecrit ce bloc dans /en/. -->
+  <link rel="alternate" hreflang="fr" href="https://balinaisa.ai/">
+  <link rel="alternate" hreflang="en" href="https://balinaisa.ai/en/">
+  <link rel="alternate" hreflang="x-default" href="https://balinaisa.ai/">
 
   <!-- Open Graph (Facebook, LinkedIn, WhatsApp, iMessage…) -->
   <meta property="og:type" content="website">

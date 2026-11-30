@@ -4,7 +4,7 @@ Front du simulateur de homestaging extérieur pour Balinaisa (mobilier teck), pr
 Ce repo ne contient que le **site statique** servi par GitHub Pages.
 
 > **Backend & IP** (flow Activepieces, guide de déploiement, brief de l'agent IA) :
-> repo privé [`balinaisa-assets`](https://github.com/charlusminus/balinaisa-assets).
+> repo privé [`balinaisa-assets`](https://github.com/Paktiz/balinaisa-assets).
 
 ## Structure
 
@@ -51,4 +51,4 @@ Testé aux breakpoints desktop / 375 / 320 px, `prefers-reduced-motion` et focus
 Le front capture (photo + coordonnées + profil particulier/pro) et POST le lead au
 webhook Activepieces. Toute la suite (agent déco IA, sélection produits + devis,
 génération d'image, Google Sheets, emails) vit dans le flow Activepieces → voir
-[`balinaisa-assets`](https://github.com/charlusminus/balinaisa-assets).
+[`balinaisa-assets`](https://github.com/Paktiz/balinaisa-assets).
